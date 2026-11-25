@@ -35,7 +35,7 @@ Write all your rules in `src/style.css`.
 
 ## How it is graded
 
-6 test points: the tests first confirm that `index.html` is unchanged, then read the computed style of each part of the brief. 4 rubric points for how well you chose your selectors (4, 3, 2 or 1): specific enough to reach the right thing, and no more than needed. The `previews` setting renders a screenshot for review.
+6 test points: the tests first confirm that `index.html` is unchanged, then read the computed style of each part of the brief. 4 rubric points for how well you chose your selectors (4, 3, 2 or 1): specific enough to reach the right thing, and no more than needed. A screenshot of your page is taken for review.
 
 Every activity also checks `student.json`: fill in your full name, student number, school email, class code **2006**, GitHub username, `room` and `pcNumber`, all as text.
 
